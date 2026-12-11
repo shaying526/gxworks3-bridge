@@ -4,7 +4,7 @@
 
 ## English
 
-[Install](#install-in-one-sentence) · [First use](#first-use) · [Editing modes](#editing-modes) · [Compatibility and troubleshooting](#compatibility-and-troubleshooting) · [License](#license)
+[Install](#install-in-one-sentence) · [First use](#first-use) · [Editing modes](#editing-modes) · [Create an ST FB](#create-an-st-function-block) · [Compatibility and troubleshooting](#compatibility-and-troubleshooting) · [License](#license)
 
 Use a local AI agent to read and edit supported Mitsubishi GX Works3 PLC project objects. The Windows x64 bundle includes a portable CLI, its .NET runtime, and the `gxworks3-edit` Agent Skill.
 
@@ -43,7 +43,11 @@ To create and register your first copy from PowerShell, follow the [copy and rea
 | When to use it | Background reads and edits to supported objects | Foreground reads, edits, or verification when explicitly selected |
 | How to check the result | Read back with the CLI, then reopen, convert, and save in GX Works3 as needed | Read back in GX Works3 and save or convert as authorized |
 
-Supported operations cover ST source, selected FBs and PRGs, local and global labels, structure members, and comments. Some writes require a specific project lineage, object ID, or declaration layout. Supported PRG declarations include selected BOOL, INT, DINT, and REAL scalars and one-dimensional INT arrays. Check references and update dependent ST before renaming, deleting, or changing a type. [File mode](skill/gxworks3-edit/references/file-direct.md) · [Editor commands](skill/gxworks3-edit/references/commands.md) · [FB operations](skill/gxworks3-edit/references/fb.md)
+Supported operations cover ST source, selected FBs and PRGs, local and global labels, structure members, and comments. Some writes require a specific project lineage, object ID, or declaration layout. Refer to the command guides for supported declaration types and array layouts. Check references and update dependent ST before renaming, deleting, or changing a type. [File mode](skill/gxworks3-edit/references/file-direct.md) · [Editor commands](skill/gxworks3-edit/references/commands.md) · [FB operations](skill/gxworks3-edit/references/fb.md)
+
+### Create an ST function block
+
+On a saved, closed, registered FX5U project copy, run `file registered fx5u fb create-preflight` with a single IEC XML definition containing the ST body and declarations. Select the existing macro-type FB file by ID. The structure and FB types referenced by the candidate must already be in the project. After reviewing the preflight, use `file registered fx5u fb create`, then read back the new definition with `file registered catalog fb`. The command reference includes a PowerShell example and the conditions for creating a new macro-type FB file in the same transaction. [File-mode FB creation](skill/gxworks3-edit/references/fb.md#文件模式直接用-iec-新建)
 
 ### Compatibility and troubleshooting
 
@@ -60,7 +64,7 @@ MIT. Runtime and dependency notices ship with the CLI. [License](LICENSE) · [Th
 
 ## 简体中文
 
-[一句话安装](#一句话安装) · [第一次使用](#第一次使用) · [两种编辑模式](#两种编辑模式) · [兼容性与排错](#兼容性与排错) · [许可证](#许可证)
+[一句话安装](#一句话安装) · [第一次使用](#第一次使用) · [两种编辑模式](#两种编辑模式) · [新建 ST 功能块](#新建-st-功能块) · [兼容性与排错](#兼容性与排错) · [许可证](#许可证)
 
 让本地 AI 读取和编辑三菱 GX Works3 工程中已支持的 PLC 对象。Windows x64 便携包包含 CLI、配套 .NET 运行时和 `gxworks3-edit` Agent Skill。
 
@@ -99,7 +103,11 @@ D:\PLC\Workspace\projects\file-direct\Trial.gx3 中的 ST 程序和功能块。
 | 使用场景 | 在后台读取或修改已支持的对象 | 显式选择前台读取、编辑或验证 |
 | 如何验证 | CLI 回读后，在 GX Works3 中重开，按需转换并保存 | 在 GX Works3 中回读，按授权保存或转换 |
 
-支持 ST 正文、限定的 FB 和 PRG、局部与全局标签、结构体成员和注释维护。部分写入要求特定的工程谱系、对象 ID 或声明布局。PRG 声明支持限定的 BOOL、INT、DINT、REAL 标量和一维 INT 数组。更名、删除或改型前，先核对引用并同步相关 ST 正文。[文件模式](skill/gxworks3-edit/references/file-direct.md) · [编辑器命令](skill/gxworks3-edit/references/commands.md) · [FB 操作](skill/gxworks3-edit/references/fb.md)
+支持 ST 正文、限定的 FB 和 PRG、局部与全局标签、结构体成员和注释维护。部分写入要求特定的工程谱系、对象 ID 或声明布局。支持的声明类型和数组布局见命令参考。更名、删除或改型前，先核对引用并同步相关 ST 正文。[文件模式](skill/gxworks3-edit/references/file-direct.md) · [编辑器命令](skill/gxworks3-edit/references/commands.md) · [FB 操作](skill/gxworks3-edit/references/fb.md)
+
+### 新建 ST 功能块
+
+对已保存、关闭并登记的 FX5U 工程副本，用 `file registered fx5u fb create-preflight` 预检单个 IEC XML 定义。候选包含完整 ST 正文与声明，按 ID 选择已有宏型 FB 文件，所用结构体和 FB 类型须已存在于目标工程。确认预检后用 `file registered fx5u fb create` 提交，再用 `file registered catalog fb` 回读。命令参考提供 PowerShell 示例，也列出了同次新建宏型 FB 文件的条件。[文件直改新建 FB](skill/gxworks3-edit/references/fb.md#文件模式直接用-iec-新建)
 
 ### 兼容性与排错
 

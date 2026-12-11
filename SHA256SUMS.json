@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "algorithm": "SHA256",
-  "createdUtc": "2026-11-11T02:06:26.5606674Z",
+  "createdUtc": "2026-12-11T17:42:21.116567+08:00",
   "files": [
     {
       "path": ".gitattributes",
@@ -140,18 +140,13 @@
     },
     {
       "path": "cli/gx3.dll",
-      "bytes": 3550720,
-      "sha256": "629594619f622f05a90ba2c80c606a6046e91bd81c560816a8fb77a8e265e861"
+      "bytes": 7029248,
+      "sha256": "cd8124a1b20e869916196f7ac0573afb2b5e751031ccdec737b5c22f595e9483"
     },
     {
       "path": "cli/gx3.exe",
       "bytes": 162304,
       "sha256": "5144a184e787187d580a6096e9f4aa7de13cc11b0b456c09eac1a77b3b918e24"
-    },
-    {
-      "path": "cli/gx3.pdb",
-      "bytes": 447192,
-      "sha256": "6ef7c703d9684727b6eaca3ab3c3c3fff2d527484f1aa9325ea6f36215917d2b"
     },
     {
       "path": "cli/gx3.runtimeconfig.json",
@@ -354,12 +349,12 @@
       "sha256": "1fab4029b47ea6643f4bb8548b7f27a2e8b764d7ec239acc891f03eababdcec3"
     },
     {
-      "path": "cli/mscordaccore_amd64_amd64_10.0.1426.52326.dll",
+      "path": "cli/mscordaccore.dll",
       "bytes": 1356120,
       "sha256": "4a9b277d882a52f19b89047748e6ab1043c1582f834b20423c8c7f16a76b6ea3"
     },
     {
-      "path": "cli/mscordaccore.dll",
+      "path": "cli/mscordaccore_amd64_amd64_10.0.1426.52326.dll",
       "bytes": 1356120,
       "sha256": "4a9b277d882a52f19b89047748e6ab1043c1582f834b20423c8c7f16a76b6ea3"
     },
@@ -1470,38 +1465,78 @@
     },
     {
       "path": "README.md",
-      "bytes": 10168,
-      "sha256": "fe459b450f1e913942cb500f17d51388e36a182e5a8de96b9ae025bef67c28ad"
+      "bytes": 11499,
+      "sha256": "95aba2fd5570a06f3d611168bbae2e8f87b9a6e5f8382650a3b654875171cdf6"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/aoi-editor-handoff.md",
+      "bytes": 4466,
+      "sha256": "c14532a99fea1e1905921aaaf5ac3f51a4686dc2a55e6e7a2645194d71f5bd68"
     },
     {
       "path": "skill/gxworks3-edit/references/commands.md",
-      "bytes": 12622,
-      "sha256": "fa8976c163b6f64f8b33064afc17a6022176871f5fb7ab033eee11df851fd7ea"
+      "bytes": 225028,
+      "sha256": "e74deabf13c7bd4827bbdfd1855b5d03c7b2defe54678d08ccee373fe430b380"
     },
     {
       "path": "skill/gxworks3-edit/references/fb.md",
-      "bytes": 9734,
-      "sha256": "2e9d73687900db0f8fbfdd66898a8be16cef12de7b04c9f59594c602f206bca4"
+      "bytes": 93565,
+      "sha256": "ec002d66d65f7f73d60ca5c4e3d1ff849b7a0eafb8e7b8816dba5eab669419e2"
     },
     {
       "path": "skill/gxworks3-edit/references/file-direct.md",
-      "bytes": 10729,
-      "sha256": "427ac702c300f695d2678b8be04d5da1ad660814884285745da97167d9705624"
+      "bytes": 23766,
+      "sha256": "4b8b82d19d26711a0b321a3e569bd1f5dbb6b1bd21edc8a0ca6fcb6cae6004ea"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/fx5u-aoi-workflow.md",
+      "bytes": 3687,
+      "sha256": "87744c13f7dbbf96b97424faea36764322e45b8f2b1ae7ba0e9216d20dfe9fc2"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/fx5u-aoi.md",
+      "bytes": 50595,
+      "sha256": "9ffff5062d7c7c122827792465cb48adabceb68016139c67376954e519ec6c39"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/fx5u-global-append.md",
+      "bytes": 21356,
+      "sha256": "1d368970b68577aa61d2c79915ee4fa03c090cee2b6e90e45d1c4db2296f1737"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/fx5u-modbus-v06.md",
+      "bytes": 5671,
+      "sha256": "839a361d63e64d5bcb7b544277e4635a9589732cb2ab4b8af7c72c812eb6d5cb"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/fx5u-modbus.md",
+      "bytes": 7550,
+      "sha256": "9f19d062f35620f553af909210ac1c79c4287dfa81710baf78b3f7bd2e282450"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/fx5u-stcomm-bindings.md",
+      "bytes": 50312,
+      "sha256": "80906c1377de9cae73b0094f57d0391e95e9865d0d9565cb4cf2177f97335a2f"
+    },
+    {
+      "path": "skill/gxworks3-edit/references/mslm-library-fb.md",
+      "bytes": 4202,
+      "sha256": "cce7a72ab4e4bde1eeac0cebe292f811b7a0dce5570de568ccac0ac7cebaeab7"
     },
     {
       "path": "skill/gxworks3-edit/references/registered.md",
-      "bytes": 25458,
-      "sha256": "7789d66fd9e668a0a373b0d16240a5f73888b9a56c800be0bcf05887d72b21c5"
+      "bytes": 72925,
+      "sha256": "83d201fe29dc8820dbfc24e56b16980955186b1e68095ffde5f59f742c6bc4e2"
     },
     {
       "path": "skill/gxworks3-edit/SKILL.md",
-      "bytes": 9211,
-      "sha256": "d8ad08694ab25560925f55498c7d5a84f6c57a5d1ace198b8ed24bdcec1323da"
+      "bytes": 14789,
+      "sha256": "0df9244b88bad57d5ad60cac019f6bafad0f1a77aebc12b86bdcbd8c596e3987"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 2291,
-      "sha256": "8a30c2745504701ba3d45a9bb0a83025757e84d4f3242ac18af15799f3793e14"
+      "bytes": 1989,
+      "sha256": "6d71d167de294e50294c811e11e7350b82397acec19de302f0ae6bef0a587dc9"
     },
     {
       "path": "Verify-Package.ps1",
