@@ -1465,8 +1465,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 11513,
-      "sha256": "f18e22a6fe1961b37de19949f5e136b75a9331dffeddc2ed8f5685e65070efb3"
+      "bytes": 11836,
+      "sha256": "0a62d4a6e499a83b1c77b0f9b2a5dca49ac5aa0f67713017046d9de807958b53"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 496,
+      "sha256": "66b8aa3a600454da98f20df03b6083ede10665ce1370976805ee244c51d264aa"
     },
     {
       "path": "skill/gxworks3-edit/references/aoi-editor-handoff.md",

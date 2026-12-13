@@ -12,7 +12,7 @@ Use a local AI agent to read and edit supported Mitsubishi GX Works3 PLC project
 
 Copy this prompt into your local AI agent.
 
-> Download and extract [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge), put the entire `cli/` folder in my local tools directory, install the entire `skill/gxworks3-edit/` folder in my user-level Skill directory (for Codex, `~/.agents/skills/gxworks3-edit/`), and run `help --json` using the absolute path to `gx3.exe`.
+> Download and extract GX Works3 Bridge from [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) and install it as `gxworks3-edit` in my user-level Skill directory (Codex: `~/.agents/skills/gxworks3-edit/`, Claude Code: `~/.claude/skills/gxworks3-edit/`, other clients: use their documented user-level directory). Keep `SKILL.md`, `cli/`, and the rest of the package together. From the installed folder, run `.\Verify-Package.ps1` and `.\cli\gx3.exe help --json` to verify the package and CLI build.
 
 ### First use
 
@@ -33,7 +33,7 @@ Use file mode to list the ST programs and function blocks in
 D:\PLC\Workspace\projects\file-direct\Trial.gx3. Read only.
 ```
 
-To create and register your first copy from PowerShell, follow the [copy and read example](#powershell). [Skill instructions](skill/gxworks3-edit/SKILL.md) · [Registered commands](skill/gxworks3-edit/references/registered.md)
+To create and register your first copy from PowerShell, follow the [copy and read example](#powershell). [Skill entry point](SKILL.md) · [Registered commands](skill/gxworks3-edit/references/registered.md)
 
 ### Editing modes
 
@@ -72,7 +72,7 @@ MIT. Runtime and dependency notices ship with the CLI. [License](LICENSE) · [Th
 
 把这句话复制给你的本地 AI。
 
-> 请从 [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) 下载并完整解压，将 `cli/` 整目录放到本机工具目录，将 `skill/gxworks3-edit/` 整目录安装到用户级全局 Skill 目录（Codex 为 `~/.agents/skills/gxworks3-edit/`），然后用 `gx3.exe` 的绝对路径运行 `help --json` 验证安装。
+> 请从 [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) 下载并完整解压 GX Works3 Bridge，以 `gxworks3-edit` 为文件夹名安装到当前用户的全局 Skill 目录（Codex 用 `~/.agents/skills/gxworks3-edit/`，Claude Code 用 `~/.claude/skills/gxworks3-edit/`，其他客户端按各自文档选择用户级 Skill 目录），保留 `SKILL.md`、`cli/` 和包内全部文件。请在安装目录运行 `.\Verify-Package.ps1` 和 `.\cli\gx3.exe help --json`，核对包的完整性和 CLI 版本。
 
 ### 第一次使用
 
@@ -93,7 +93,7 @@ D:\PLC\Workspace\projects\file-direct\Trial.gx3 中的 ST 程序和功能块。
 这次只读取。
 ```
 
-第一次创建和登记副本，可直接执行下方的 [PowerShell 示例](#powershell)。[Skill 入口](skill/gxworks3-edit/SKILL.md) · [登记命令](skill/gxworks3-edit/references/registered.md)
+第一次创建和登记副本，可直接执行下方的 [PowerShell 示例](#powershell)。[Skill 入口](SKILL.md) · [登记命令](skill/gxworks3-edit/references/registered.md)
 
 ### 两种编辑模式
 
