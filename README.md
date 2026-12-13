@@ -12,7 +12,7 @@ Use a local AI agent to read and edit supported Mitsubishi GX Works3 PLC project
 
 Copy this prompt into your local AI agent.
 
-> Download and extract [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge), put the entire `cli/` folder in my local tools directory, install `skill/gxworks3-edit/` in this project's Skill directory (`.agents/skills/gxworks3-edit/` for Codex), and run `help --json` using the absolute path to `gx3.exe`.
+> Download and extract [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge), put the entire `cli/` folder in my local tools directory, install the entire `skill/gxworks3-edit/` folder in my user-level Skill directory (for Codex, `~/.agents/skills/gxworks3-edit/`), and run `help --json` using the absolute path to `gx3.exe`.
 
 ### First use
 
@@ -25,7 +25,7 @@ Choose **Code → Download ZIP**, extract the bundle, and run these commands in 
 
 The first command checks the bundle against its SHA-256 manifest. The second lists the available commands and the CLI build. You can run both before opening a project or installing GX Works3.
 
-Open your AI session in the project with the Skill installed. Give it the CLI path, workspace, and exact path to a saved, closed, registered project copy. For example:
+Open an AI session in the project you want to work on. Give it the CLI path, workspace, and exact path to a saved, closed, registered project copy. For example:
 
 ```text
 $gxworks3-edit Use the absolute path I provided for gx3.exe.
@@ -72,7 +72,7 @@ MIT. Runtime and dependency notices ship with the CLI. [License](LICENSE) · [Th
 
 把这句话复制给你的本地 AI。
 
-> 请从 [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) 下载并完整解压，将 `cli/` 整目录放到本机工具目录，将 `skill/gxworks3-edit/` 整目录安装到项目的 Skill 目录（Codex 为 `.agents/skills/gxworks3-edit/`），然后用 `gx3.exe` 的绝对路径运行 `help --json` 验证安装。
+> 请从 [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) 下载并完整解压，将 `cli/` 整目录放到本机工具目录，将 `skill/gxworks3-edit/` 整目录安装到用户级全局 Skill 目录（Codex 为 `~/.agents/skills/gxworks3-edit/`），然后用 `gx3.exe` 的绝对路径运行 `help --json` 验证安装。
 
 ### 第一次使用
 
@@ -85,7 +85,7 @@ MIT. Runtime and dependency notices ship with the CLI. [License](LICENSE) · [Th
 
 第一条按 SHA-256 清单校验文件，第二条显示可用命令和 CLI 构建标识。两条命令都可以在尚未安装 GX Works3 或打开工程时执行。
 
-在已安装 Skill 的项目里开启 AI 会话，提供 CLI 路径、工作区和准确的工程副本路径。工程副本应已保存、关闭并完成登记。例如：
+在要操作的项目里开启 AI 会话，提供 CLI 路径、工作区和准确的工程副本路径。工程副本应已保存、关闭并完成登记。例如：
 
 ```text
 $gxworks3-edit 使用我提供的 gx3.exe 绝对路径，走文件模式列出
