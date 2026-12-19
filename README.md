@@ -12,7 +12,7 @@ Use a local AI agent to read and edit supported Mitsubishi GX Works3 PLC project
 
 Copy this prompt into your local AI agent.
 
-> Download and extract GX Works3 Bridge from [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) and install it as `gxworks3-edit` in my user-level Skill directory (Codex: `~/.agents/skills/gxworks3-edit/`, Claude Code: `~/.claude/skills/gxworks3-edit/`, other clients: use their documented user-level directory). Keep `SKILL.md`, `cli/`, and the rest of the package together. From the installed folder, run `.\Verify-Package.ps1` and `.\cli\gx3.exe help --json` to verify the package and CLI build.
+> Download and fully extract GX Works3 Bridge from [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge). Install the complete package as a `gxworks3-edit` folder in your user-level Skill directory (Codex: `~/.agents/skills/gxworks3-edit/`, Claude Code: `~/.claude/skills/gxworks3-edit/`, other clients: follow their documentation for the user-level Skill directory), keeping `SKILL.md`, `cli/`, and all package files. From the installed folder, run `.\Verify-Package.ps1` and `.\cli\gx3.exe help --json` to verify package integrity and the CLI version.
 
 ### First use
 
@@ -72,7 +72,7 @@ MIT. Runtime and dependency notices ship with the CLI. [License](LICENSE) · [Th
 
 把这句话复制给你的本地 AI。
 
-> 请从 [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) 下载并完整解压 GX Works3 Bridge，以 `gxworks3-edit` 为文件夹名安装到当前用户的全局 Skill 目录（Codex 用 `~/.agents/skills/gxworks3-edit/`，Claude Code 用 `~/.claude/skills/gxworks3-edit/`，其他客户端按各自文档选择用户级 Skill 目录），保留 `SKILL.md`、`cli/` 和包内全部文件。请在安装目录运行 `.\Verify-Package.ps1` 和 `.\cli\gx3.exe help --json`，核对包的完整性和 CLI 版本。
+> 请从 [https://github.com/shaying526/gxworks3-bridge](https://github.com/shaying526/gxworks3-bridge) 下载并完整解压 GX Works3 Bridge，将整个包作为 `gxworks3-edit` 文件夹安装到当前用户的全局 Skill 目录（Codex 用 `~/.agents/skills/gxworks3-edit/`，Claude Code 用 `~/.claude/skills/gxworks3-edit/`，其他客户端按各自文档选择用户级 Skill 目录），保留 `SKILL.md`、`cli/` 及包内全部文件。请在安装目录运行 `.\Verify-Package.ps1` 和 `.\cli\gx3.exe help --json`，核对包完整性和 CLI 版本。
 
 ### 第一次使用
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "algorithm": "SHA256",
-  "createdUtc": "2026-12-11T17:42:21.116567+08:00",
+  "createdUtc": "2026-12-19T09:32:51.471480+00:00",
   "files": [
     {
       "path": ".gitattributes",
@@ -1465,8 +1465,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11836,
-      "sha256": "0a62d4a6e499a83b1c77b0f9b2a5dca49ac5aa0f67713017046d9de807958b53"
+      "bytes": 11894,
+      "sha256": "3be0d17a0c2724d8a602fd4e8070541117cfaf37411bb88435fb256b825f6d28"
     },
     {
       "path": "SKILL.md",
