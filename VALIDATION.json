@@ -1,63 +1,39 @@
 {
   "schemaVersion": 1,
-  "cliBuild": "gx3-workflow-preview-20261206-920",
+  "cliBuild": "gx3-file-direct-preview-20261228-1647",
   "gxVersion": "1.128J",
   "packagePlatform": "win-x64",
-  "releaseStatus": "github_public_distribution",
+  "releaseStatus": "offline_preview",
   "build": {
     "selfContained": true,
     "runtime": "10.0.14",
     "exeSha256": "5144a184e787187d580a6096e9f4aa7de13cc11b0b456c09eac1a77b3b918e24",
-    "dllSha256": "cd8124a1b20e869916196f7ac0573afb2b5e751031ccdec737b5c22f595e9483",
+    "dllSha256": "23a51b27501f28a31a32c26246cc77b82d1147cff5eae83187e33e744ddf1213",
     "codeViewPathRedacted": true,
     "debugSymbolsIncluded": false
   },
-  "validation": {
-    "reallocations": 6,
+  "developmentValidation": {
+    "scope": "Selected FX5U LD PRG restore on an isolated offline copy",
+    "checks": 11600,
+    "rejectedPlans": 8,
+    "selectedRungs": 8,
+    "changedRungs": 7,
+    "unchangedRungs": 50,
+    "auditChecks": 54,
     "gxErrors": 0,
     "gxWarnings": 0,
-    "editorServiceChecks": 62,
-    "cliRoutingChecks": 706,
-    "executionTarget": "event:MAIN1",
-    "localRowsAdded": [
-      "BOOL",
-      "WORD[2x2]",
-      "ST_CC",
-      "ST_CC[2]",
-      "FB_TON"
-    ],
-    "localArraysRenamed": 1,
-    "localArraysDeleted": 1,
-    "rowIdsPreserved": true,
-    "instanceIdsPreserved": true,
-    "preservedManualAssignments": 70,
-    "clipboardSequenceUnchanged": true,
-    "recordOrigin": "Build920 local acceptance on independent GX Works3 1.128J fixtures"
-  },
-  "scope": {
-    "eventPrgOrdinaryLocalLabels": true,
-    "windows11": "not tested",
-    "plcOnline": "not run"
-  },
-  "verifiedCapabilityHistory": {
-    "ordinaryStFbIecCreation": {
-      "verifiedBuild": "gx3-workflow-preview-20261124-502",
-      "gxReallocationErrors": 0,
-      "gxReallocationWarnings": 0,
-      "savedAndReopened": true
-    }
+    "savedAndReopened": true,
+    "closeWarning": "GX reported incomplete shutdown. Both processes exited, file locks released and saved fingerprints matched."
   },
   "publicPackageChecks": {
-    "passed": true,
-    "cliBuild": "gx3-workflow-preview-20261206-920",
-    "osVersion": "10.0.19045.0",
-    "manifestFiles": 309,
-    "readmeCopyAndRegister": true,
-    "readmeStObjects": 16,
-    "newMacroPreflight": "preflight_ok",
-    "existingMacroPreflight": "preflight_ok",
-    "unsupportedScalarInOutRejectedBeforeWrite": true,
-    "engineeringFileSha256Unchanged": true,
-    "packageDll": "cd8124a1b20e869916196f7ac0573afb2b5e751031ccdec737b5c22f595e9483"
-  }
+    "help": true,
+    "registeredLdList": true,
+    "projectUnchanged": true,
+    "scope": "Development DLL with only its CodeView path redacted. Offline write and reopen checks used the development build."
+  },
+  "notTested": [
+    "Live PLC",
+    "Windows 11",
+    "All project formats"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "algorithm": "SHA256",
-  "createdUtc": "2026-12-19T09:32:51.471480+00:00",
+  "createdUtc": "2026-12-28T07:45:57.4684657+00:00",
   "files": [
     {
       "path": ".gitattributes",
@@ -140,8 +140,8 @@
     },
     {
       "path": "cli/gx3.dll",
-      "bytes": 7029248,
-      "sha256": "cd8124a1b20e869916196f7ac0573afb2b5e751031ccdec737b5c22f595e9483"
+      "bytes": 11545088,
+      "sha256": "23a51b27501f28a31a32c26246cc77b82d1147cff5eae83187e33e744ddf1213"
     },
     {
       "path": "cli/gx3.exe",
@@ -349,12 +349,12 @@
       "sha256": "1fab4029b47ea6643f4bb8548b7f27a2e8b764d7ec239acc891f03eababdcec3"
     },
     {
-      "path": "cli/mscordaccore.dll",
+      "path": "cli/mscordaccore_amd64_amd64_10.0.1426.52326.dll",
       "bytes": 1356120,
       "sha256": "4a9b277d882a52f19b89047748e6ab1043c1582f834b20423c8c7f16a76b6ea3"
     },
     {
-      "path": "cli/mscordaccore_amd64_amd64_10.0.1426.52326.dll",
+      "path": "cli/mscordaccore.dll",
       "bytes": 1356120,
       "sha256": "4a9b277d882a52f19b89047748e6ab1043c1582f834b20423c8c7f16a76b6ea3"
     },
@@ -1465,8 +1465,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11894,
-      "sha256": "3be0d17a0c2724d8a602fd4e8070541117cfaf37411bb88435fb256b825f6d28"
+      "bytes": 12711,
+      "sha256": "4e94fe3212057b112a72658c5d5282808b45bfc81dce7ffe8079699768ed17c7"
     },
     {
       "path": "SKILL.md",
@@ -1524,6 +1524,11 @@
       "sha256": "80906c1377de9cae73b0094f57d0391e95e9865d0d9565cb4cf2177f97335a2f"
     },
     {
+      "path": "skill/gxworks3-edit/references/ladder.md",
+      "bytes": 1958,
+      "sha256": "8f22c6275f6591a23aa4b3a651e4cc806d3e0896c706ad52e24824fcb07a0d5d"
+    },
+    {
       "path": "skill/gxworks3-edit/references/mslm-library-fb.md",
       "bytes": 4202,
       "sha256": "cce7a72ab4e4bde1eeac0cebe292f811b7a0dce5570de568ccac0ac7cebaeab7"
@@ -1535,13 +1540,13 @@
     },
     {
       "path": "skill/gxworks3-edit/SKILL.md",
-      "bytes": 14789,
-      "sha256": "0df9244b88bad57d5ad60cac019f6bafad0f1a77aebc12b86bdcbd8c596e3987"
+      "bytes": 15040,
+      "sha256": "ba0ecf5162d7115c6056cb4f2c696436a78c55baebaa002640efbde0cff8c9cf"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 1989,
-      "sha256": "6d71d167de294e50294c811e11e7350b82397acec19de302f0ae6bef0a587dc9"
+      "bytes": 1292,
+      "sha256": "b23e13dd49f722a957bf4bb95f40fb9b1196958844970816d6584f13b2569632"
     },
     {
       "path": "Verify-Package.ps1",
