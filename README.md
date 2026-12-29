@@ -4,7 +4,7 @@
 
 ## English
 
-**Build 1647 · Offline ladder editing preview.** Read supported FX5U ladder programs, review conditions, outputs and FB wiring, and restore selected rungs from a matching export. Use a closed, registered project copy. After writing, convert offline in GX Works3, save, reopen and compare the resulting logic. See the [ladder guide](skill/gxworks3-edit/references/ladder.md) and [validation scope](VALIDATION.json).
+**Build 1744 · Offline ladder editing preview.** Reorder parallel branches with notes, change a single FB call and check direct D-word conflicts across scheduled LD programs. Read supported FX5U ladder programs, review conditions, outputs and FB wiring, and restore selected rungs from a matching export. Use a closed, registered project copy. After writing, convert offline in GX Works3, save, reopen and compare the resulting logic. See the [ladder guide](skill/gxworks3-edit/references/ladder.md) and [validation scope](VALIDATION.json).
 
 [Install](#install-in-one-sentence) · [First use](#first-use) · [Editing modes](#editing-modes) · [Create an ST FB](#create-an-st-function-block) · [Compatibility and troubleshooting](#compatibility-and-troubleshooting) · [License](#license)
 
@@ -66,7 +66,7 @@ MIT. Runtime and dependency notices ship with the CLI. [License](LICENSE) · [Th
 
 ## 简体中文
 
-**Build 1647 · 离线梯形图编辑预览。** 支持读取已验证范围内的 FX5U 梯形图，核对条件、输出和 FB 接线，并从匹配的导出计划恢复选定梯级。仅在已关闭、已登记的工程副本上操作。写入后请用 GX Works3 离线转换、保存并重开核对。[梯形图说明](skill/gxworks3-edit/references/ladder.md) · [验证范围](VALIDATION.json)
+**Build 1744 · 离线梯形图编辑预览。** 新增并联支路调序与注释随动、单次 FB 调用改接及调度内 LD 程序直接 D 字冲突复核。支持读取已验证范围内的 FX5U 梯形图，核对条件、输出和 FB 接线，并从匹配的导出计划恢复选定梯级。仅在已关闭、已登记的工程副本上操作。写入后请用 GX Works3 离线转换、保存并重开核对。[梯形图说明](skill/gxworks3-edit/references/ladder.md) · [验证范围](VALIDATION.json)
 
 [一句话安装](#一句话安装) · [第一次使用](#第一次使用) · [两种编辑模式](#两种编辑模式) · [新建 ST 功能块](#新建-st-功能块) · [兼容性与排错](#兼容性与排错) · [许可证](#许可证)
 

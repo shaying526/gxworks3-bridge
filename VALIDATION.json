@@ -1,35 +1,36 @@
 {
   "schemaVersion": 1,
-  "cliBuild": "gx3-file-direct-preview-20261228-1647",
+  "cliBuild": "gx3-file-direct-preview-20261229-1744",
   "gxVersion": "1.128J",
   "packagePlatform": "win-x64",
   "releaseStatus": "offline_preview",
   "build": {
     "selfContained": true,
     "runtime": "10.0.14",
-    "exeSha256": "5144a184e787187d580a6096e9f4aa7de13cc11b0b456c09eac1a77b3b918e24",
-    "dllSha256": "23a51b27501f28a31a32c26246cc77b82d1147cff5eae83187e33e744ddf1213",
+    "exeSha256": "2367321e896584a6d021312d8a78be9e757930734d6a0723684457af662fbd9b",
+    "dllSha256": "2928716807360cd6a537f573958069a4b4defecfcd4b955cdef0af7a42cf4172",
     "codeViewPathRedacted": true,
     "debugSymbolsIncluded": false
   },
   "developmentValidation": {
-    "scope": "Selected FX5U LD PRG restore on an isolated offline copy",
-    "checks": 11600,
-    "rejectedPlans": 8,
-    "selectedRungs": 8,
-    "changedRungs": 7,
-    "unchangedRungs": 50,
-    "auditChecks": 54,
+    "scope": "Offline FX5U LD, one of four calls to the same FB instance",
     "gxErrors": 0,
     "gxWarnings": 0,
     "savedAndReopened": true,
-    "closeWarning": "GX reported incomplete shutdown. Both processes exited, file locks released and saved fingerprints matched."
+    "checkedLdPeers": 12,
+    "unchangedOtherBlocks": 8
   },
   "publicPackageChecks": {
-    "help": true,
-    "registeredLdList": true,
-    "projectUnchanged": true,
-    "scope": "Development DLL with only its CodeView path redacted. Offline write and reopen checks used the development build."
+    "scope": "Self-contained CLI. Preflight and write before CodeView redaction. GX reallocation, save, cold reopen and peer review with the distributed binary.",
+    "gxErrors": 0,
+    "gxWarnings": 0,
+    "cleanCloses": 2,
+    "checkedLdPeers": 12,
+    "targetLadderRowsChanged": 1,
+    "archiveMembers": 316,
+    "changedMembersAfterRebuild": 102,
+    "emptyOutputCountsKnown": false,
+    "restoredTestCopy": true
   },
   "notTested": [
     "Live PLC",

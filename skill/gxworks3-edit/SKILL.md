@@ -6,8 +6,8 @@ description: 通过便携 CLI 读取和编辑 GX Works3 独立工程副本中的
 # GX Works3 工程编辑
 
 整理方式：AI 根据项目讨论整理。\
-当前状态：配套 CLI 候选构建 `gx3-file-direct-preview-20261228-1647`，涵盖 FX5U 文件编辑及 Bridge 编辑器流程。实际验收范围见同包 `VALIDATION.json`。\
-最后更新：2026-12-28（Asia/Shanghai）。
+当前状态：配套 CLI 离线预览构建 `gx3-file-direct-preview-20261229-1744`，涵盖 FX5U 文件编辑及 Bridge 编辑器流程。实际验收范围见同包 `VALIDATION.json`。\
+最后更新：2026-12-29（Asia/Shanghai）。
 
 ## 梯形图 LD
 
